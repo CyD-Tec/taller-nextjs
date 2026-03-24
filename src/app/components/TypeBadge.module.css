@@ -1,0 +1,20 @@
+/* TypeBadge */
+
+.badge {
+  display: inline-block;
+  background-color: var(--badge-color, #999);
+  color: var(--poke-white);
+  font-size: 10px;
+  font-weight: 700;
+  padding: 2px 8px;
+  border-radius: var(--radius-full);
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  white-space: nowrap;
+  text-shadow: 0 1px 1px rgba(0, 0, 0, 0.25);
+}
+
+.md {
+  font-size: var(--font-size-sm);
+  padding: 4px 14px;
+}

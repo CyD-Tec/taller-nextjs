@@ -1,0 +1,40 @@
+/* SearchInput */
+
+.wrap {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.icon {
+  position: absolute;
+  left: var(--space-3);
+  font-size: var(--font-size-base);
+  pointer-events: none;
+  user-select: none;
+}
+
+.input {
+  width: 100%;
+  padding: 10px var(--space-4) 10px 40px;
+  border: 2px solid var(--poke-gray-200);
+  border-radius: var(--radius-full);
+  font-size: var(--font-size-base);
+  color: var(--poke-black);
+  background: var(--poke-white);
+  outline: none;
+  transition: border-color 0.15s ease;
+}
+
+.input:focus {
+  border-color: var(--poke-red);
+}
+
+.input::placeholder {
+  color: var(--poke-gray-400);
+}
+
+/* Remove native search clear button */
+.input::-webkit-search-cancel-button {
+  -webkit-appearance: none;
+}

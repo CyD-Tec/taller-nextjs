@@ -1,0 +1,39 @@
+/* StatBar */
+
+.row {
+  display: grid;
+  grid-template-columns: 72px 36px 1fr;
+  align-items: center;
+  gap: var(--space-2);
+}
+
+.label {
+  font-size: var(--font-size-xs);
+  font-weight: 700;
+  color: var(--poke-gray-600);
+  text-align: right;
+  white-space: nowrap;
+  text-transform: uppercase;
+  letter-spacing: 0.4px;
+}
+
+.value {
+  font-size: var(--font-size-sm);
+  font-weight: 700;
+  color: var(--poke-black);
+  text-align: right;
+  font-family: monospace;
+}
+
+.track {
+  height: 8px;
+  background: var(--poke-gray-200);
+  border-radius: var(--radius-full);
+  overflow: hidden;
+}
+
+.fill {
+  height: 100%;
+  border-radius: var(--radius-full);
+  transition: width 0.4s ease;
+}

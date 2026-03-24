@@ -1,0 +1,122 @@
+/* Generacion pages */
+
+/* List */
+.genGrid {
+  display: grid;
+  grid-template-columns: repeat(1, 1fr);
+  gap: var(--space-4);
+  padding-bottom: var(--space-16);
+}
+
+@media (min-width: 480px) {
+  .genGrid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (min-width: 768px) {
+  .genGrid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+.genCard {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: var(--space-2);
+  border-radius: var(--radius-md);
+  background: var(--poke-white);
+  border-left: 6px solid var(--gen-color, var(--poke-gray-300));
+  padding: var(--space-5) var(--space-6);
+  box-shadow: var(--shadow-card);
+  text-decoration: none;
+  transition: transform 0.15s, box-shadow 0.15s;
+}
+
+.genCard:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.12);
+}
+
+.genEmoji {
+  font-size: 2rem;
+}
+
+.genLabel {
+  font-size: var(--font-size-xl);
+  font-weight: 800;
+  color: var(--gen-color, var(--poke-black));
+  margin: 0;
+}
+
+.genRegion {
+  font-size: var(--font-size-base);
+  font-weight: 700;
+  color: var(--poke-black);
+  margin: 0;
+}
+
+.genGames {
+  font-size: var(--font-size-sm);
+  color: var(--poke-gray-400);
+  margin: 0;
+}
+
+/* Detail */
+.backLink {
+  display: inline-block;
+  font-size: var(--font-size-sm);
+  font-weight: 600;
+  color: var(--poke-red);
+  padding: var(--space-4) 0;
+  text-decoration: none;
+}
+
+.backLink:hover {
+  text-decoration: underline;
+}
+
+.detailContent {
+  padding-bottom: var(--space-16);
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-8);
+}
+
+.sectionTitle {
+  font-size: var(--font-size-2xl);
+  font-weight: 800;
+  margin-bottom: var(--space-4);
+  color: var(--poke-black);
+}
+
+.pokemonGrid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: var(--space-4);
+}
+
+@media (min-width: 480px) {
+  .pokemonGrid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+@media (min-width: 768px) {
+  .pokemonGrid {
+    grid-template-columns: repeat(4, 1fr);
+  }
+}
+
+@media (min-width: 1280px) {
+  .pokemonGrid {
+    grid-template-columns: repeat(6, 1fr);
+  }
+}
+
+.countNote {
+  font-size: var(--font-size-sm);
+  color: var(--poke-gray-400);
+  margin-bottom: var(--space-4);
+}

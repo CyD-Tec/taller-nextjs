@@ -1,0 +1,129 @@
+/* ========================================
+   Header
+   ======================================== */
+
+.header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 100;
+  height: var(--header-height);
+  background-color: var(--poke-red);
+  box-shadow: var(--shadow-header);
+}
+
+.headerInner {
+  max-width: var(--max-width);
+  margin: 0 auto;
+  padding: 0 var(--space-4);
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-4);
+}
+
+@media (min-width: 768px) {
+  .headerInner {
+    padding: 0 var(--space-8);
+  }
+}
+
+/* Logo */
+.logo {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+  text-decoration: none;
+  flex-shrink: 0;
+}
+
+.logoBall {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  background: var(--poke-white);
+  border: 3px solid var(--poke-black);
+  font-size: 0;
+  position: relative;
+  overflow: hidden;
+}
+
+.logoBall::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 50%;
+  background: var(--poke-red-light);
+}
+
+.logoBall::after {
+  content: '';
+  position: absolute;
+  top: 50%;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: var(--poke-white);
+}
+
+.logoText {
+  font-size: var(--font-size-xl);
+  font-weight: 800;
+  color: var(--poke-yellow);
+  letter-spacing: -0.5px;
+  text-shadow: 1px 1px 0 var(--poke-black);
+}
+
+/* Nav */
+.nav {
+  display: flex;
+  align-items: center;
+  gap: var(--space-1);
+  overflow-x: auto;
+  scrollbar-width: none;
+}
+
+.nav::-webkit-scrollbar {
+  display: none;
+}
+
+.navLink {
+  padding: 6px var(--space-3);
+  border-radius: var(--radius-full);
+  font-size: var(--font-size-sm);
+  font-weight: 600;
+  color: rgba(255, 255, 255, 0.9);
+  white-space: nowrap;
+  transition: background-color 0.15s ease, color 0.15s ease;
+}
+
+.navLink:hover {
+  background-color: rgba(255, 255, 255, 0.2);
+  color: var(--poke-white);
+}
+
+/* Footer */
+.footer {
+  background-color: var(--poke-black);
+  color: rgba(255, 255, 255, 0.6);
+  text-align: center;
+  padding: var(--space-6) var(--space-4);
+  font-size: var(--font-size-sm);
+  margin-top: auto;
+}
+
+.footerLink {
+  color: var(--poke-yellow);
+  text-decoration: underline;
+}
+
+.footerLink:hover {
+  color: var(--poke-yellow-dark);
+}

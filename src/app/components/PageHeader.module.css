@@ -1,0 +1,28 @@
+/* PageHeader */
+
+.header {
+  background: linear-gradient(135deg, var(--poke-red-dark) 0%, var(--poke-red) 100%);
+  padding: var(--space-8) 0 var(--space-6);
+  margin-bottom: var(--space-8);
+}
+
+.emoji {
+  display: block;
+  font-size: 2.5rem;
+  margin-bottom: var(--space-2);
+}
+
+.title {
+  font-size: var(--font-size-3xl);
+  font-weight: 900;
+  color: var(--poke-white);
+  text-shadow: 1px 1px 0 var(--poke-red-dark);
+  letter-spacing: -1px;
+}
+
+.description {
+  margin-top: var(--space-2);
+  font-size: var(--font-size-base);
+  color: rgba(255, 255, 255, 0.8);
+  max-width: 600px;
+}
